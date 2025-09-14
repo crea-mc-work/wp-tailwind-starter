@@ -1,0 +1,12 @@
+# SO / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# Node / build
+node_modules/
+npm-debug.log*
+# Si prefieres compilar en el deploy, descomenta la siguiente línea:
+# dist/

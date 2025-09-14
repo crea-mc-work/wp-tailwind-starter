@@ -1,0 +1,12 @@
+{
+  "name": "psi-theme",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "tailwindcss -i ./assets/input.css -o ./dist/style.css --watch",
+    "build": "tailwindcss -i ./assets/input.css -o ./dist/style.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.13",
+    "tailwindcss": "^4.1.13"
+  }
+}
